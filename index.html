@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sistema Acadêmico</title>
+
+  <!-- Fonte -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <!-- Chart.js -->
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="layout">
+
+  <aside class="sidebar">
+    <h2>Mackenzie</h2>
+
+    <nav>
+      <a onclick="navigate('home')">Home</a>
+      <a onclick="navigate('alunos')">Alunos</a>
+      <a onclick="navigate('professores')">Professores</a>
+      <a onclick="navigate('projetos')">Projetos</a>
+    </nav>
+
+    <div class="sidebar-footer">
+      <button onclick="toggleDarkMode()">🌙 Dark Mode</button>
+      <button onclick="logout()">Sair</button>
+    </div>
+  </aside>
+
+  <main id="content"></main>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
